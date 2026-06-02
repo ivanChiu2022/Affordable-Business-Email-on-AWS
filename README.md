@@ -31,7 +31,7 @@ Fully managed AWS infrastructure
 
 # Architecture
 
-![Affordable Business Email on AWS](image.png)
+![Affordable Business Email on AWS](Affordable Business Email on AWS.png)
 
 # Amazon SES
 
