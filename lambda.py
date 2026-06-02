@@ -1,4 +1,4 @@
-```python
+
 # Import AWS SDK (boto3) for Python
 # Allows Lambda to talk to AWS services such as S3 and SES
 import boto3
